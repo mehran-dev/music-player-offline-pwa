@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+:root { --bg:#0f1115; --card:#161921; --fg:#e8e8e8; --muted:#a0a4ad; --accent:#4dd0e1; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--fg);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+.app-header, .app-footer {
+  display:flex; align-items:center; justify-content:space-between;
+  padding: 12px 16px; background: #0b0d12; position: sticky; top:0; z-index:10;
+}
+.app-footer { position: static; justify-content: center; gap:8px; opacity:.8; }
+.container { flex: 1; display: grid; place-items: center; padding: 24px; }
+.player {
+  width: min(680px, 92vw);
+  background: var(--card);
+  border: 1px solid #222633;
+  border-radius: 16px;
+  padding: 20px;
+  display: grid;
+  gap: 14px;
+}
+.cover {
+  width: 100%; height: auto; border-radius: 12px; border: 1px solid #2a2f3f;
+}
+.track-meta h2 { margin: 0 0 4px; font-size: 1.25rem; }
+.track-meta p { margin: 0; color: var(--muted); }
+.controls { display: flex; gap: 10px; }
+.controls button {
+  border: 0; padding: 10px 14px; border-radius: 10px; background: #212638; color: var(--fg);
+  font-size: 1rem; cursor: pointer;
+}
+.controls button:hover { background: #2a3150; }
+.playlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.playlist li {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 12px; border-radius: 8px; background: #1a1f2d; border: 1px solid #2a2f3f;
+}
+.playlist li button {
+  border:0; padding: 6px 10px; border-radius: 6px; background: #252b3f; color: var(--fg); cursor: pointer;
+}
+.badge {
+  display:inline-flex; align-items:center; gap:6px;
+  padding: 4px 8px; border-radius: 999px; background: #1f2635; color: #b9ffd6; border: 1px solid #2a3347;
+  text-transform: lowercase; font-variant: all-small-caps; letter-spacing: .04em;
+}
+.upload-btn {
+  display:inline-flex; align-items:center; gap:10px; padding: 10px 12px; border: 1px dashed #2d3550;
+  border-radius: 10px; cursor: pointer; color: var(--muted);
+}
+.upload-btn input { display:none; }

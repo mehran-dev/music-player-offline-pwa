@@ -1,0 +1,11 @@
+{
+  "name": "Offline PWA Music Player",
+  "short_name": "PWA Player",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1115",
+  "theme_color": "#111111",
+  "description": "A minimal offline-capable PWA music player demo.",
+  "icons": []
+}
